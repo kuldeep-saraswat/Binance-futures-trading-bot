@@ -1,0 +1,5 @@
+2026-05-20 18:00:00 | INFO | Placing order | Symbol=BTCUSDT Side=BUY Type=MARKET Quantity=0.001 Price=None
+2026-05-20 18:00:01 | INFO | Order Response: {'orderId': 123456789, 'status': 'FILLED', 'executedQty': '0.001', 'avgPrice': '68000'}
+
+2026-05-20 18:05:00 | INFO | Placing order | Symbol=BTCUSDT Side=SELL Type=LIMIT Quantity=0.001 Price=70000
+2026-05-20 18:05:01 | INFO | Order Response: {'orderId': 987654321, 'status': 'NEW', 'executedQty': '0', 'avgPrice': '0'}
